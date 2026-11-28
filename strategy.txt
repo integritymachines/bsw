@@ -1,0 +1,30 @@
+BSW — Election Forensics — Strategy
+v0.1 | 2026-11-28 | GPT-6.2
+Status: A APPROVED.
+
+AMBITION
+Produce a defensible, reproducible empirical assessment of possible directional counting and reporting error in the documented BSW election case, including uncertainty and materiality.
+
+RATIONALE
+A certified record is the output of a counting and correction process, not an independent observation of the latent quantity. Mechanism-specific signatures and selective correction must be accounted for.
+
+SCOPE
+The documented case, official records and paired observations where available, plausible clerical mechanisms, comparison groups, identification and magnitude analysis. General upstream inference methodology belongs in H1H2. No partisan or legal determination.
+
+APPROACH
+Map the record-generation and correction process; specify competing explanations before testing; compare their observable signatures, robustness and assumptions; report remaining uncertainty and alternative interpretations.
+
+ACTORS, ROLES, AUTHORITIES (ARA)
+Proposed: A governs case scope and release; H coordinates; B independently analyzes data and mechanisms; R controls identification, evidence and reproducibility; S prepares the research article.
+
+STOCKS, FLOWS, TRANSFORMATIONS (SFT)
+Stocks: original records, source provenance, process map, candidate models, analytical evidence and manuscript. Flows: records to process reconstruction to tests and magnitude estimates to independent review. Transformations: record linkage, accounting, model comparison and uncertainty analysis.
+
+PRINCIPLES
+Preserve null and rival explanations; distinguish directional error from intentional wrongdoing, observed corrections from residual estimates, and empirical inference from adjudication.
+
+CONSTRAINTS
+Do not assert a corrected outcome without sufficient evidence; preserve source records and disclose selection, confounding and missing audit information. No assumed intervention or desired result.
+
+ENDPOINT
+Submission-ready case article (APSR is named in existing background) with reproducible analysis, calibrated findings and limitations. Transfer general methodological results to H1H2; stop when the available evidence cannot identify further claims.
